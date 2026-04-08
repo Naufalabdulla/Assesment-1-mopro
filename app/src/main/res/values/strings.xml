@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Zodiak</string>
+    <string name="aquarius_descriptio">aquarius_image</string>
+    <string name="aries_descriptio">aries_image</string>
+    <string name="cancer_descriptio">cancer_image</string>
+    <string name="capricorn_descriptio">capricorn_image</string>
+    <string name="gemini_descriptio">gemini_image</string>
+    <string name="leo_descriptio">leo_image</string>
+    <string name="libra_descriptio">libra_image</string>
+    <string name="piscies_descriptio">piscies_image</string>
+    <string name="sagittarius_descriptio">sagittarius_image</string>
+    <string name="scorpio_descriptio">scorpio_image</string>
+    <string name="taurus_descriptio">taurus_image</string>
+    <string name="virgo_descriptio">virgo_image</string>
+
+    <string name="aquarius" translatable="false">aquarius</string>
+    <string name="aries" translatable="false">aries</string>
+    <string name="cancer" translatable="false">cancer</string>
+    <string name="capricorn" translatable="false">capricorn</string>
+    <string name="gemini" translatable="false">gemini</string>
+    <string name="leo" translatable="false">leo</string>
+    <string name="libra" translatable="false">libra</string>
+    <string name="piscies" translatable="false">piscies</string>
+    <string name="sagittarius" translatable="false">sagittarius</string>
+    <string name="scorpio" translatable="false">scorpio</string>
+    <string name="taurus" translatable="false">taurus</string>
+    <string name="virgo" translatable="false">virgo</string>
+
+    <string name="january">january</string>
+    <string name="february">february</string>
+    <string name="march">march</string>
+    <string name="april">april</string>
+    <string name="may">may</string>
+    <string name="june">june</string>
+    <string name="july">july</string>
+    <string name="august">august</string>
+    <string name="september" translatable="false">september</string>
+    <string name="october">october</string>
+    <string name="november" translatable="false">november</string>
+    <string name="december">december</string>
+
+    <string name="input_invalid">Input Is Invalid</string>
+
+</resources>

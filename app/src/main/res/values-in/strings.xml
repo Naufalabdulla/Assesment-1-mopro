@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zodiak</string>
+    <string name="january">January</string>
+    <string name="aquarius_descriptio">gambar_aquarius</string>
+    <string name="aries_descriptio">gambar_aries</string>
+    <string name="cancer_descriptio">gambar_cancer</string>
+    <string name="capricorn_descriptio">gambar_capricorn</string>
+    <string name="gemini_descriptio">gambar_gemini</string>
+    <string name="leo_descriptio">gambar_leo</string>
+    <string name="libra_descriptio">gambar_libra</string>
+    <string name="piscies_descriptio">gambar_piscies</string>
+    <string name="sagittarius_descriptio">gambar_sagittarius</string>
+    <string name="scorpio_descriptio">gambar_scorpio</string>
+    <string name="taurus_descriptio">gambar_taurus</string>
+    <string name="virgo_descriptio">gambar_virgo</string>
+    <string name="february">februari</string>
+    <string name="march">maret</string>
+    <string name="april">april</string>
+    <string name="may">mei</string>
+    <string name="june">juni</string>
+    <string name="july">juli</string>
+    <string name="august">agustus</string>
+    <string name="october">oktober</string>
+    <string name="december">desember</string>
+    <string name="input_invalid">input tidak bisa diproses</string>
+</resources>
